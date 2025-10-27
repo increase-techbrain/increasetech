@@ -1,0 +1,35 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wdth,wght@75..100,300&display=swap');
+
+
+@import "tailwindcss";
+
+
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+/*
+@keyframes blink{
+
+  0%, 100%{
+    background-color: red;
+    color: white;
+  }
+  50%{
+    background-color: white;
+    color: red;
+  }
+}
+
+.animate-blink{
+  animation: blink 1s infinite;
+}*/
